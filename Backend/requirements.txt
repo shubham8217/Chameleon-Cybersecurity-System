@@ -1,0 +1,42 @@
+# Chameleon Adaptive Deception System - Backend Requirements
+# Python Version: 3.12.7
+# Last Updated: 2025-11-23
+
+# Web Framework & Server
+fastapi==0.104.1              # Modern web framework for building APIs
+uvicorn==0.24.0               # ASGI server for FastAPI
+python-multipart==0.0.6       # Form data parsing support
+
+# Database
+pymongo==4.6.0                # MongoDB driver
+motor==3.3.2                  # Async MongoDB driver for FastAPI
+
+# Machine Learning & Data Processing
+tensorflow            # ML framework for attack classification
+numpy>=1.26.0                 # Numerical computing library (compatible with Python 3.12)
+
+# Data Validation & Settings
+pydantic               # Data validation using Python type hints
+pydantic-settings      # Settings management for Pydantic
+
+# HTTP Client & Networking
+httpx==0.25.2                 # Async HTTP client for geo-location API
+requests==2.31.0              # HTTP library for blockchain operations
+
+# Security & Authentication
+python-jose[cryptography]==3.3.0  # JWT token handling
+passlib[bcrypt]==1.7.4            # Password hashing
+
+# Blockchain & Web3
+web3>=6.0.0                 # Ethereum blockchain integration
+py-solc-x>=1.1.0            # Solidity compiler wrapper
+
+# PDF Generation
+reportlab==4.0.7              # PDF generation for incident reports
+
+# Configuration
+python-dotenv==1.0.0          # Environment variable management
+
+# Privacy-Preserving Threat Intelligence
+# pybloom-live==4.0.0           # Bloom filters for pattern matching (UNUSED)
+# eth-account==0.10.0           # Ethereum account management (UNUSED)
